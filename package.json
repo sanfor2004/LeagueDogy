@@ -1,0 +1,33 @@
+{
+  "name": "league-dogy",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "npm run typecheck && npm run lint && npm run build",
+    "ddragon:sync": "node scripts/ddragon-sync.mjs",
+    "ddragon:check": "node scripts/ddragon-sync.mjs --check",
+    "ddragon:force": "node scripts/ddragon-sync.mjs --force",
+    "predev": "node scripts/ddragon-sync.mjs --soft"
+  },
+  "dependencies": {
+    "next": "16.3.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "description": "League Dogy — a pocket-sized co-pilot for League of Legends. UI kit and app shell."
+}
